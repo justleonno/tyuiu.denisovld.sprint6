@@ -12,7 +12,7 @@ namespace tyuiu.denisovld.sprint6.Task1.V20.Lib
             {
                 if ((Math.Cos(i) - 2 * i) != 0)
                 {
-                    double f = ((2 * i - 3) / (Math.Cos(i) - 2 * i)) + 5 - Math.Sin(i);
+                    double f = ((double)(2 * i - 3) / (double)(Math.Cos(i) - 2 * i)) + 5*i - Math.Sin(i);
                     result[count] = Math.Round(f, 2);
                     count++;
                 }
