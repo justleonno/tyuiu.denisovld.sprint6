@@ -59,6 +59,7 @@
             // 
             // buttonSave_DLD
             // 
+            buttonSave_DLD.Enabled = false;
             buttonSave_DLD.Location = new Point(142, 11);
             buttonSave_DLD.Name = "buttonSave_DLD";
             buttonSave_DLD.Size = new Size(129, 101);
