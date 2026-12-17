@@ -24,9 +24,9 @@ namespace tyuiu.denisovld.sprint6.Task7.V11.Lib
             }
             for (int i = 0; i < rows; i++)
             {
-                if (matrix[5, i] < 0)
+                if (matrix[4, i] < 0)
                 {
-                    matrix[5, i] = 9;
+                    matrix[4, i] = 9;
                 }
             }
             return matrix;
